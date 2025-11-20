@@ -1,0 +1,1350 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FurEverHome - Find Your Perfect Pet Companion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Fur<span>EverHome</span> <span class="paw-icon">🐾</span></a>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-links">
+                    <a href="#" class="nav-link active" data-page="home">Home</a>
+                    <a href="#" class="nav-link" data-page="login" id="login-nav">Login</a>
+                    <a href="#" class="nav-link" data-page="signup" id="signup-nav">Sign Up</a>
+                    <a href="#" class="nav-link" data-page="adopter-portal" id="adopter-portal-nav" style="display: none;">Adopter Portal</a>
+                    <a href="#" class="nav-link" data-page="owner-portal" id="owner-portal-nav" style="display: none;">Owner Portal</a>
+                    <a href="#" class="nav-link" data-page="shelter-portal" id="shelter-portal-nav" style="display: none;">Shelter Portal</a>
+                    <a href="#" class="nav-link" id="logout-nav" style="display: none;">Logout</a>
+                </div>
+                <div class="auth-buttons" id="auth-buttons">
+                    <button class="btn btn-outline" data-page="login">Login</button>
+                    <button class="btn btn-primary" data-page="signup">Sign Up</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Pages -->
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content fade-in">
+                        <h1>Find Your Perfect Pet Companion</h1>
+                        <p>Connecting loving homes with pets in need. Browse our available pets or list your pet for adoption.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" data-page="login">Find a Pet</button>
+                            <button class="btn btn-outline" data-page="signup">List a Pet</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="features">
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">🐶</div>
+                        <h3>Adopt a Pet</h3>
+                        <p>Browse our database of pets looking for their forever homes. Filter by species, size, and location.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">🏠</div>
+                        <h3>List a Pet</h3>
+                        <p>Have a pet that needs a new home? List them on our platform to find the perfect adopter.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon">❤️</div>
+                        <h3>Save Lives</h3>
+                        <p>By adopting, you're giving a pet a second chance at a happy life. Join our community of pet lovers.</p>
+                    </div>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">1,250+</div>
+                        <div class="stat-label">Pets Adopted</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Active Listings</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Happy Owners</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="page auth-background">
+            <!-- Background paw prints in heart shape -->
+            <div class="paw-bg" style="top: 10%; left: 20%; animation-delay: 0s;">🐾</div>
+            <div class="paw-bg" style="top: 15%; left: 30%; animation-delay: 1s;">🐾</div>
+            <div class="paw-bg" style="top: 20%; left: 40%; animation-delay: 2s;">🐾</div>
+            <div class="paw-bg" style="top: 15%; left: 50%; animation-delay: 3s;">🐾</div>
+            <div class="paw-bg" style="top: 10%; left: 60%; animation-delay: 4s;">🐾</div>
+            <div class="paw-bg" style="top: 20%; left: 70%; animation-delay: 5s;">🐾</div>
+            <div class="paw-bg" style="top: 30%; left: 75%; animation-delay: 6s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 70%; animation-delay: 7s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 60%; animation-delay: 8s;">🐾</div>
+            <div class="paw-bg" style="top: 55%; left: 50%; animation-delay: 9s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 40%; animation-delay: 10s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 30%; animation-delay: 11s;">🐾</div>
+            <div class="paw-bg" style="top: 30%; left: 25%; animation-delay: 12s;">🐾</div>
+            <div class="paw-bg" style="top: 60%; left: 20%; animation-delay: 13s;">🐾</div>
+            <div class="paw-bg" style="top: 70%; left: 30%; animation-delay: 14s;">🐾</div>
+            <div class="paw-bg" style="top: 75%; left: 40%; animation-delay: 15s;">🐾</div>
+            <div class="paw-bg" style="top: 70%; left: 50%; animation-delay: 16s;">🐾</div>
+            <div class="paw-bg" style="top: 60%; left: 60%; animation-delay: 17s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 70%; animation-delay: 18s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 75%; animation-delay: 19s;">🐾</div>
+            <div class="paw-bg" style="top: 80%; left: 20%; animation-delay: 20s;">🐾</div>
+            <div class="paw-bg" style="top: 85%; left: 30%; animation-delay: 21s;">🐾</div>
+            <div class="paw-bg" style="top: 90%; left: 40%; animation-delay: 22s;">🐾</div>
+            <div class="paw-bg" style="top: 85%; left: 50%; animation-delay: 23s;">🐾</div>
+            <div class="paw-bg" style="top: 80%; left: 60%; animation-delay: 24s;">🐾</div>
+            
+            <div class="container">
+                <div class="auth-container fade-in">
+                    <h2 class="auth-title">Login to Your Account</h2>
+                    
+                    <div class="role-selector">
+                        <div class="role-option active" data-role="adopter">Adopter</div>
+                        <div class="role-option" data-role="owner">Pet Owner</div>
+                        <div class="role-option" data-role="shelter">Shelter</div>
+                    </div>
+                    
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-input" id="login-password" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" data-page="home">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Login</button>
+                        </div>
+                    </form>
+                    
+                    <div class="auth-switch">
+                        <p>Don't have an account? <a href="#" class="auth-link" data-page="signup">Sign up</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Signup Page -->
+        <div id="signup" class="page auth-background">
+            <!-- Background paw prints in heart shape -->
+            <div class="paw-bg" style="top: 10%; left: 20%; animation-delay: 0s;">🐾</div>
+            <div class="paw-bg" style="top: 15%; left: 30%; animation-delay: 1s;">🐾</div>
+            <div class="paw-bg" style="top: 20%; left: 40%; animation-delay: 2s;">🐾</div>
+            <div class="paw-bg" style="top: 15%; left: 50%; animation-delay: 3s;">🐾</div>
+            <div class="paw-bg" style="top: 10%; left: 60%; animation-delay: 4s;">🐾</div>
+            <div class="paw-bg" style="top: 20%; left: 70%; animation-delay: 5s;">🐾</div>
+            <div class="paw-bg" style="top: 30%; left: 75%; animation-delay: 6s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 70%; animation-delay: 7s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 60%; animation-delay: 8s;">🐾</div>
+            <div class="paw-bg" style="top: 55%; left: 50%; animation-delay: 9s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 40%; animation-delay: 10s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 30%; animation-delay: 11s;">🐾</div>
+            <div class="paw-bg" style="top: 30%; left: 25%; animation-delay: 12s;">🐾</div>
+            <div class="paw-bg" style="top: 60%; left: 20%; animation-delay: 13s;">🐾</div>
+            <div class="paw-bg" style="top: 70%; left: 30%; animation-delay: 14s;">🐾</div>
+            <div class="paw-bg" style="top: 75%; left: 40%; animation-delay: 15s;">🐾</div>
+            <div class="paw-bg" style="top: 70%; left: 50%; animation-delay: 16s;">🐾</div>
+            <div class="paw-bg" style="top: 60%; left: 60%; animation-delay: 17s;">🐾</div>
+            <div class="paw-bg" style="top: 50%; left: 70%; animation-delay: 18s;">🐾</div>
+            <div class="paw-bg" style="top: 40%; left: 75%; animation-delay: 19s;">🐾</div>
+            <div class="paw-bg" style="top: 80%; left: 20%; animation-delay: 20s;">🐾</div>
+            <div class="paw-bg" style="top: 85%; left: 30%; animation-delay: 21s;">🐾</div>
+            <div class="paw-bg" style="top: 90%; left: 40%; animation-delay: 22s;">🐾</div>
+            <div class="paw-bg" style="top: 85%; left: 50%; animation-delay: 23s;">🐾</div>
+            <div class="paw-bg" style="top: 80%; left: 60%; animation-delay: 24s;">🐾</div>
+            
+            <div class="container">
+                <div class="auth-container fade-in">
+                    <h2 class="auth-title">Create an Account</h2>
+                    
+                    <div class="role-selector">
+                        <div class="role-option active" data-role="adopter">Adopter</div>
+                        <div class="role-option" data-role="owner">Pet Owner</div>
+                        <div class="role-option" data-role="shelter">Shelter</div>
+                    </div>
+                    
+                    <form id="signup-form">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-input" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-input" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-input" id="signup-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Address</label>
+                            <textarea class="form-textarea" id="signup-address" required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" data-page="home">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Sign Up</button>
+                        </div>
+                    </form>
+                    
+                    <div class="auth-switch">
+                        <p>Already have an account? <a href="#" class="auth-link" data-page="login">Login</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adopter Portal -->
+        <div id="adopter-portal" class="page adopter-portal">
+            <div class="container">
+                <div class="welcome-message fade-in">
+                    <h2>Welcome to Your Adopter Portal!</h2>
+                    <p>Find your perfect furry friend and give them a forever home</p>
+                </div>
+                
+                <div class="portal-nav">
+                    <a href="#" class="portal-nav-link active" data-section="browse-pets"><i class="fas fa-paw"></i> Browse Pets</a>
+                    <a href="#" class="portal-nav-link" data-section="my-applications"><i class="fas fa-file-alt"></i> My Applications</a>
+                    <a href="#" class="portal-nav-link" data-section="my-profile"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#" class="portal-nav-link" id="adopter-logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+                
+                <!-- Browse Pets Section -->
+                <div id="browse-pets" class="portal-section active">
+                    <h2 class="section-title adopter-title">Find Your Perfect Pet</h2>
+                    
+                    <!-- Search and Filter Section -->
+                    <div class="search-filter fade-in">
+                        <div class="search-bar">
+                            <input type="text" class="search-input" placeholder="Search by name or breed...">
+                            <button class="search-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                        <div class="filters">
+                            <div class="filter-group">
+                                <label class="filter-label">Species</label>
+                                <select class="form-select" id="species-filter">
+                                    <option value="all">All Species</option>
+                                    <option value="dog">Dog</option>
+                                    <option value="cat">Cat</option>
+                                    <option value="rabbit">Rabbit</option>
+                                    <option value="bird">Bird</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label class="filter-label">Size</label>
+                                <select class="form-select" id="size-filter">
+                                    <option value="all">All Sizes</option>
+                                    <option value="small">Small</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="large">Large</option>
+                                </select>
+                            </div>
+                            <div class="filter-group">
+                                <label class="filter-label">Source</label>
+                                <select class="form-select" id="source-filter">
+                                    <option value="all">All Sources</option>
+                                    <option value="owner">Owner</option>
+                                    <option value="shelter">Shelter</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pets Grid -->
+                    <div class="pets-grid" id="pets-container">
+                        <!-- Pet cards will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- My Applications Section -->
+                <div id="my-applications" class="portal-section">
+                    <h2 class="section-title adopter-title">My Adoption Applications</h2>
+                    
+                    <div class="applications-list" id="applications-container">
+                        <!-- Applications will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- My Profile Section -->
+                <div id="my-profile" class="portal-section">
+                    <h2 class="section-title adopter-title">My Profile</h2>
+                    
+                    <div class="profile-container">
+                        <div class="profile-sidebar">
+                            <img src="" alt="Profile" class="profile-avatar" id="adopter-avatar">
+                            <h3 class="profile-name" id="profile-user-name">Loading...</h3>
+                            <p class="profile-role">Pet Adopter</p>
+                            
+                            <div class="profile-stats">
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="profile-applications">0</div>
+                                    <div class="profile-stat-label">Applications</div>
+                                </div>
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="profile-adoptions">0</div>
+                                    <div class="profile-stat-label">Adoptions</div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-primary" style="width: 100%;" id="edit-adopter-profile">Edit Profile</button>
+                        </div>
+                        
+                        <div class="profile-content">
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Personal Information</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" id="adopter-profile-name" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" id="adopter-profile-email" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-input" id="adopter-profile-phone" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Address</label>
+                                    <textarea class="form-textarea" id="adopter-profile-address" readonly></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Adoption Preferences</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Preferred Pet Types</label>
+                                    <input type="text" class="form-input" id="adopter-profile-pet-types" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Home Type</label>
+                                    <input type="text" class="form-input" id="adopter-profile-home-type" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Yard Available</label>
+                                    <input type="text" class="form-input" id="adopter-profile-yard" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Other Pets</label>
+                                    <input type="text" class="form-input" id="adopter-profile-other-pets" readonly>
+                                </div>
+                            </div>
+
+                            <!-- Follow-up Section -->
+                            <div class="profile-section" id="followup-section">
+                                <h4 class="profile-section-title">Follow-up Requests</h4>
+                                <p>Respond to follow-up requests from pet owners here.</p>
+                                <div class="followup-requests" id="followup-requests-container">
+                                    <!-- Follow-up requests will be dynamically generated here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Owner Portal -->
+        <div id="owner-portal" class="page owner-portal">
+            <div class="container">
+                <div class="welcome-message fade-in">
+                    <h2>Welcome to Your Owner Portal!</h2>
+                    <p>Manage your pets and help them find loving forever homes</p>
+                </div>
+                
+                <div class="portal-nav">
+                    <a href="#" class="portal-nav-link active" data-section="my-pets"><i class="fas fa-paw"></i> My Pets</a>
+                    <a href="#" class="portal-nav-link" data-section="adoption-requests"><i class="fas fa-file-alt"></i> Adoption Requests</a>
+                    <a href="#" class="portal-nav-link" data-section="owner-profile"><i class="fas fa-user"></i> My Profile</a>
+                    <a href="#" class="portal-nav-link" id="owner-logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+                
+                <!-- My Pets Section -->
+                <div id="my-pets" class="portal-section active">
+                    <h2 class="section-title owner-title">Pet Owner Portal</h2>
+                    
+                    <!-- Owner Actions -->
+                    <div class="owner-actions">
+                        <button class="btn btn-secondary" id="add-pet-btn"><i class="fas fa-plus"></i> Add Pet for Adoption</button>
+                    </div>
+                    
+                    <!-- My Pets Section -->
+                    <h3 style="margin-bottom: 1.5rem;">My Listed Pets</h3>
+                    <div class="pets-grid" id="owner-pets-container">
+                        <!-- Owner's pets will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- Adoption Requests Section -->
+                <div id="adoption-requests" class="portal-section">
+                    <h2 class="section-title owner-title">Adoption Requests</h2>
+                    
+                    <div class="requests-list" id="requests-container">
+                        <!-- Adoption requests will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- Owner Profile Section -->
+                <div id="owner-profile" class="portal-section">
+                    <h2 class="section-title owner-title">My Profile</h2>
+                    
+                    <div class="profile-container">
+                        <div class="profile-sidebar owner-profile">
+                            <img src="" alt="Profile" class="profile-avatar" id="owner-avatar">
+                            <h3 class="profile-name" id="owner-profile-user-name">Loading...</h3>
+                            <p class="profile-role">Pet Owner</p>
+                            
+                            <div class="profile-stats">
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="owner-profile-pets">0</div>
+                                    <div class="profile-stat-label">Listed Pets</div>
+                                </div>
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="owner-profile-adoptions">0</div>
+                                    <div class="profile-stat-label">Successful Adoptions</div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-secondary" style="width: 100%;" id="edit-owner-profile">Edit Profile</button>
+                        </div>
+                        
+                        <div class="profile-content">
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Personal Information</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" id="owner-profile-name" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" id="owner-profile-email" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-input" id="owner-profile-phone" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Address</label>
+                                    <textarea class="form-textarea" id="owner-profile-address" readonly></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Shelter Information</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Shelter Name</label>
+                                    <input type="text" class="form-input" id="owner-profile-shelter-name" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Years of Experience</label>
+                                    <input type="text" class="form-input" id="owner-profile-experience" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Specialization</label>
+                                    <input type="text" class="form-input" id="owner-profile-specialization" readonly>
+                                </div>
+                            </div>
+
+                            <!-- Follow-up Management Section -->
+                            <div class="profile-section" id="followup-management">
+                                <h4 class="profile-section-title">Follow-up Management</h4>
+                                <p>Create and manage follow-up requests for adopters.</p>
+                                <button class="btn btn-secondary create-followup-btn">Create Follow-up Request</button>
+                                <div class="followup-requests" id="owner-followup-requests">
+                                    <!-- Follow-up requests will be dynamically generated here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shelter Portal -->
+        <div id="shelter-portal" class="page shelter-portal">
+            <div class="container">
+                <div class="welcome-message fade-in">
+                    <h2>Welcome to Your Shelter Portal!</h2>
+                    <p>Manage shelter pets and help them find loving forever homes</p>
+                </div>
+                
+                <div class="portal-nav">
+                    <a href="#" class="portal-nav-link active" data-section="shelter-pets"><i class="fas fa-paw"></i> Shelter Pets</a>
+                    <a href="#" class="portal-nav-link" data-section="shelter-requests"><i class="fas fa-file-alt"></i> Adoption Requests</a>
+                    <a href="#" class="portal-nav-link" data-section="shelter-profile"><i class="fas fa-user"></i> Shelter Profile</a>
+                    <a href="#" class="portal-nav-link" id="shelter-logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+                
+                <!-- Shelter Pets Section -->
+                <div id="shelter-pets" class="portal-section active">
+                    <h2 class="section-title shelter-title">Shelter Portal</h2>
+                    
+                    <!-- Shelter Actions -->
+                    <div class="shelter-actions">
+                        <button class="btn btn-shelter" id="add-shelter-pet-btn"><i class="fas fa-plus"></i> Add Pet for Adoption</button>
+                    </div>
+                    
+                    <!-- Shelter Pets Section -->
+                    <h3 style="margin-bottom: 1.5rem;">Our Shelter Pets</h3>
+                    <div class="pets-grid" id="shelter-pets-container">
+                        <!-- Shelter pets will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- Shelter Requests Section -->
+                <div id="shelter-requests" class="portal-section">
+                    <h2 class="section-title shelter-title">Adoption Requests</h2>
+                    
+                    <div class="requests-list" id="shelter-requests-container">
+                        <!-- Adoption requests will be dynamically generated here -->
+                    </div>
+                </div>
+
+                <!-- Shelter Profile Section -->
+                <div id="shelter-profile" class="portal-section">
+                    <h2 class="section-title shelter-title">Shelter Profile</h2>
+                    
+                    <div class="profile-container">
+                        <div class="profile-sidebar shelter-profile">
+                            <img src="" alt="Profile" class="profile-avatar" id="shelter-avatar">
+                            <h3 class="profile-name" id="shelter-profile-user-name">Loading...</h3>
+                            <p class="profile-role">Pet Shelter</p>
+                            
+                            <div class="profile-stats">
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="shelter-profile-pets">0</div>
+                                    <div class="profile-stat-label">Listed Pets</div>
+                                </div>
+                                <div class="profile-stat">
+                                    <div class="profile-stat-number" id="shelter-profile-adoptions">0</div>
+                                    <div class="profile-stat-label">Successful Adoptions</div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-shelter" style="width: 100%;" id="edit-shelter-profile">Edit Profile</button>
+                        </div>
+                        
+                        <div class="profile-content">
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Shelter Information</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Shelter Name</label>
+                                    <input type="text" class="form-input" id="shelter-profile-name" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" id="shelter-profile-email" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-input" id="shelter-profile-phone" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Address</label>
+                                    <textarea class="form-textarea" id="shelter-profile-address" readonly></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-section">
+                                <h4 class="profile-section-title">Shelter Details</h4>
+                                <div class="form-group">
+                                    <label class="form-label">Years of Operation</label>
+                                    <input type="text" class="form-input" id="shelter-profile-experience" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Specialization</label>
+                                    <input type="text" class="form-input" id="shelter-profile-specialization" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Capacity</label>
+                                    <input type="text" class="form-input" id="shelter-profile-capacity" readonly>
+                                </div>
+                            </div>
+
+                            <!-- Follow-up Management Section -->
+                            <div class="profile-section" id="shelter-followup-management">
+                                <h4 class="profile-section-title">Follow-up Management</h4>
+                                <p>Create and manage follow-up requests for adopters.</p>
+                                <button class="btn btn-shelter create-followup-btn">Create Follow-up Request</button>
+                                <div class="followup-requests" id="shelter-followup-requests">
+                                    <!-- Follow-up requests will be dynamically generated here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FurEverHome</h3>
+                    <p>Connecting loving homes with pets in need. Our mission is to give every pet a second chance at a happy life.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#" data-page="login"><i class="fas fa-chevron-right"></i> Login</a></li>
+                        <li><a href="#" data-page="signup"><i class="fas fa-chevron-right"></i> Sign Up</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pet Adoption</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pet Listing</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Adoption Process</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pet Care Resources</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> 123 Pet Street, Animal City</a></li>
+                        <li><a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (234) 567-890</a></li>
+                        <li><a href="mailto:info@fureverhome.com"><i class="fas fa-envelope"></i> info@fureverhome.com</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Mon - Fri: 9AM - 6PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FurEverHome. All rights reserved. | Designed with ❤️ for pets</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Pet Details Modal -->
+    <div class="modal" id="pet-detail-modal">
+        <div class="modal-content pet-detail-modal">
+            <button class="modal-close" id="close-pet-modal">&times;</button>
+            <h3 class="modal-title" id="pet-modal-name">Pet Name</h3>
+            <img src="" alt="Pet Image" class="pet-image" id="pet-modal-image">
+            <div class="pet-detail-info">
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Breed</span>
+                    <span id="pet-modal-breed">Breed</span>
+                </div>
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Age</span>
+                    <span id="pet-modal-age">Age</span>
+                </div>
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Gender</span>
+                    <span id="pet-modal-gender">Gender</span>
+                </div>
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Size</span>
+                    <span id="pet-modal-size">Size</span>
+                </div>
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Location</span>
+                    <span id="pet-modal-location">Location</span>
+                </div>
+                <div class="pet-detail-item">
+                    <span class="pet-detail-label">Vaccination</span>
+                    <span id="pet-modal-vaccination">Vaccination Status</span>
+                </div>
+                <div class="pet-detail-item" id="pet-modal-rescue-location-container" style="display: none;">
+                    <span class="pet-detail-label">Rescue Location</span>
+                    <span id="pet-modal-rescue-location">Rescue Location</span>
+                </div>
+                <div class="pet-detail-item" id="pet-modal-medical-condition-container" style="display: none;">
+                    <span class="pet-detail-label">Medical Condition</span>
+                    <span id="pet-modal-medical-condition">Medical Condition</span>
+                </div>
+            </div>
+            
+            <!-- Vaccination Certificate Section in Pet Details -->
+            <div class="vaccination-certificate-section" id="pet-modal-vaccination-certificate" style="display: none;">
+                <h4 class="vaccination-certificate-title">Vaccination Certificate</h4>
+                <button class="view-certificate-btn" id="view-vaccination-certificate">View Vaccination Certificate</button>
+            </div>
+            
+            <div class="adoption-amount" id="pet-modal-amount">
+                Adoption Fee: ₹5,000
+            </div>
+            <div class="pet-description">
+                <span class="pet-detail-label">Description</span>
+                <p id="pet-modal-description">Pet description goes here.</p>
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-outline" id="cancel-pet-modal">Cancel</button>
+                <button class="btn btn-primary" id="apply-adoption-btn">Apply for Adoption</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Adoption Form Modal -->
+    <div class="modal" id="adoption-form-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-form-modal">&times;</button>
+            <h3 class="modal-title">Adoption Application Form</h3>
+            <form id="adoption-form">
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" id="applicant-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" id="applicant-email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-input" id="applicant-phone" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-textarea" id="applicant-address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Home Type</label>
+                    <select class="form-select" id="home-type" required>
+                        <option value="">Select Home Type</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="house">House</option>
+                        <option value="farm">Farm</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Do you have a yard?</label>
+                    <select class="form-select" id="has-yard" required>
+                        <option value="">Select Option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Do you have other pets?</label>
+                    <select class="form-select" id="has-pets" required>
+                        <option value="">Select Option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Experience with pets</label>
+                    <textarea class="form-textarea" id="pet-experience" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Reason for adoption</label>
+                    <textarea class="form-textarea" id="adoption-reason" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancel-form">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Assessment Modal -->
+    <div class="modal" id="assessment-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-assessment-modal">&times;</button>
+            <div class="assessment-container">
+                <h2 class="assessment-title">Pet Care Assessment</h2>
+                
+                <div class="assessment-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="assessment-progress" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-text" id="progress-text">Question 1 of 10</div>
+                </div>
+                
+                <form id="assessment-form">
+                    <div id="assessment-questions">
+                        <!-- Questions will be dynamically inserted here -->
+                    </div>
+                    
+                    <div class="assessment-actions">
+                        <button type="button" class="btn btn-outline" id="prev-question">Previous</button>
+                        <button type="button" class="btn btn-primary" id="next-question">Next</button>
+                    </div>
+                    
+                    <div id="assessment-complete" style="display: none;">
+                        <div class="assessment-score">
+                            <div class="score-value" id="assessment-score-value">0/100</div>
+                            <div class="score-text" id="assessment-score-text">Assessment Score</div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="retake-assessment">Retake Assessment</button>
+                            <button type="submit" class="btn btn-primary">Submit Application</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Adoption Agreement Modal -->
+    <div class="modal" id="agreement-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-agreement-modal">&times;</button>
+            <div class="agreement-container">
+                <h2 class="agreement-title">Adoption Agreement</h2>
+                
+                <div class="agreement-content">
+                    <div class="agreement-section">
+                        <h4>1. Commitment to Care</h4>
+                        <p>I understand that adopting a pet is a long-term commitment and I agree to provide proper care for the animal for its entire life.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>2. Veterinary Care</h4>
+                        <p>I agree to provide regular veterinary care including vaccinations, check-ups, and any necessary medical treatment.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>3. Proper Nutrition</h4>
+                        <p>I agree to provide appropriate food and clean water for the pet according to its age, size, and health requirements.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>4. Safe Environment</h4>
+                        <p>I agree to provide a safe, clean, and comfortable living environment for the pet, both indoors and outdoors.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>5. Exercise and Socialization</h4>
+                        <p>I agree to provide adequate exercise, mental stimulation, and socialization appropriate for the pet's breed and age.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>6. Identification</h4>
+                        <p>I agree to ensure the pet wears proper identification at all times and to keep microchip information updated.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>7. No Transfer of Ownership</h4>
+                        <p>I agree not to sell, trade, or transfer ownership of the pet to any other individual or organization without prior approval.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>8. Return Policy</h4>
+                        <p>If I can no longer care for the pet, I agree to contact the rescue organization first to arrange for its return.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>9. Follow-up Visits</h4>
+                        <p>I agree to allow follow-up visits or provide updates as requested by the rescue organization to ensure the pet's wellbeing.</p>
+                    </div>
+                    
+                    <div class="agreement-section">
+                        <h4>10. Compliance with Laws</h4>
+                        <p>I agree to comply with all local laws and regulations regarding pet ownership, including licensing and leash laws.</p>
+                    </div>
+                </div>
+                
+                <div class="agreement-checkbox">
+                    <input type="checkbox" id="agree-terms" required>
+                    <label for="agree-terms">I have read and agree to all the terms and conditions outlined in this adoption agreement.</label>
+                </div>
+                
+                <div class="agreement-signature">
+                    <h4>Digital Signature</h4>
+                    <p>Please provide your signature below to confirm your agreement:</p>
+                    
+                    <div class="signature-pad" id="signature-pad"></div>
+                    
+                    <div class="signature-actions">
+                        <button type="button" class="btn btn-outline" id="clear-signature">Clear Signature</button>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="cancel-agreement">Cancel</button>
+                        <button type="button" class="btn btn-primary" id="submit-agreement" disabled>Submit Agreement</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Pet Modal -->
+    <div class="modal" id="add-pet-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-add-pet-modal">&times;</button>
+            <h3 class="modal-title" id="add-pet-modal-title">Add Pet for Adoption</h3>
+            <form id="add-pet-form">
+                <input type="hidden" id="edit-pet-id">
+                <div class="form-group">
+                    <label class="form-label">Pet Name</label>
+                    <input type="text" class="form-input" id="pet-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Species</label>
+                    <select class="form-select" id="pet-species" required>
+                        <option value="">Select Species</option>
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="rabbit">Rabbit</option>
+                        <option value="bird">Bird</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Breed</label>
+                    <input type="text" class="form-input" id="pet-breed" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Age</label>
+                    <input type="text" class="form-input" id="pet-age" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Gender</label>
+                    <select class="form-select" id="pet-gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Size</label>
+                    <select class="form-select" id="pet-size" required>
+                        <option value="">Select Size</option>
+                        <option value="small">Small</option>
+                        <option value="medium">Medium</option>
+                        <option value="large">Large</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Location</label>
+                    <input type="text" class="form-input" id="pet-location" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Vaccination Status</label>
+                    <select class="form-select" id="pet-vaccination" required>
+                        <option value="">Select Status</option>
+                        <option value="vaccinated">Vaccinated</option>
+                        <option value="not-vaccinated">Not Vaccinated</option>
+                    </select>
+                </div>
+                
+                <!-- Rescue Location and Medical Condition (for shelter pets) -->
+                <div class="form-group" id="rescue-location-group" style="display: none;">
+                    <label class="form-label">Rescue Location</label>
+                    <input type="text" class="form-input" id="pet-rescue-location">
+                </div>
+                
+                <div class="form-group" id="medical-condition-group" style="display: none;">
+                    <label class="form-label">Medical Condition</label>
+                    <textarea class="form-textarea" id="pet-medical-condition"></textarea>
+                </div>
+                
+                <!-- Vaccination Certificate Upload Section -->
+                <div class="form-group" id="vaccination-certificate-section" style="display: none;">
+                    <label class="form-label">Vaccination Certificate</label>
+                    <div class="file-upload">
+                        <input type="file" class="file-upload-input" id="vaccination-certificate-upload" accept="image/*,.pdf">
+                        <label for="vaccination-certificate-upload" class="file-upload-label">
+                            <span id="vaccination-file-upload-text">Upload Vaccination Certificate (Image or PDF)</span>
+                        </label>
+                        <img id="vaccination-certificate-preview" class="file-upload-preview" src="" alt="Vaccination certificate preview">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Adoption Fee (₹)</label>
+                    <input type="number" class="form-input" id="pet-amount" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Description</label>
+                    <textarea class="form-textarea" id="pet-description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Pet Image</label>
+                    <div class="file-upload">
+                        <input type="file" class="file-upload-input" id="pet-image-upload" accept="image/*">
+                        <label for="pet-image-upload" class="file-upload-label">
+                            <span id="file-upload-text">Click to upload or drag and drop</span>
+                        </label>
+                        <img id="pet-image-preview" class="file-upload-preview" src="" alt="Pet image preview">
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancel-add-pet">Cancel</button>
+                    <button type="submit" class="btn btn-secondary" id="submit-pet-btn">Add Pet</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Details Modal -->
+    <div class="modal" id="contact-details-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-contact-modal">&times;</button>
+            <h3 class="modal-title">Contact Information</h3>
+            <div class="contact-details">
+                <h4 class="contact-title" id="contact-person-name">Contact Name</h4>
+                <div class="contact-info">
+                    <div>
+                        <strong>Email:</strong> <span id="contact-email">email@example.com</span>
+                    </div>
+                    <div>
+                        <strong>Phone:</strong> <span id="contact-phone">(555) 123-4567</span>
+                    </div>
+                    <div>
+                        <strong>Address:</strong> <span id="contact-address">123 Main St, City, State</span>
+                    </div>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-outline" id="close-contact-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Adoption Certificate -->
+    <div class="modal" id="certificate-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-certificate-modal">&times;</button>
+            <div class="certificate">
+                <h1 class="certificate-title">Certificate of Adoption</h1>
+                <h2 class="certificate-subtitle">This certifies that</h2>
+                <div class="certificate-body">
+                    <p><strong id="certificate-adopter-name">[Adopter Name]</strong></p>
+                    <p>has officially adopted</p>
+                    <p><strong id="certificate-pet-name">[Pet Name]</strong></p>
+                    <img src="" alt="Pet Image" class="certificate-pet-image" id="certificate-pet-image">
+                    <p>on <strong id="certificate-date">[Date]</strong></p>
+                    <p>This act of kindness and compassion provides a loving forever home for this animal.</p>
+                </div>
+                <div class="certificate-signatures">
+                    <div class="certificate-signature">
+                        <div class="signature-line"></div>
+                        <p>Adopter Signature</p>
+                    </div>
+                    <div class="certificate-signature">
+                        <div class="signature-line"></div>
+                        <p>Pet Owner Signature</p>
+                    </div>
+                </div>
+            </div>
+            <div class="form-actions" style="margin-top: 2rem;">
+                <button class="btn btn-outline" id="close-certificate">Close</button>
+                <button class="btn btn-primary" id="print-certificate">Print Certificate</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vaccination Certificate Modal -->
+    <div class="modal vaccination-certificate-modal" id="vaccination-certificate-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-vaccination-certificate-modal">&times;</button>
+            <h3 class="modal-title">Vaccination Certificate</h3>
+            <div id="vaccination-certificate-content">
+                <!-- Certificate content will be dynamically inserted here -->
+            </div>
+            <div class="certificate-actions">
+                <button class="btn btn-outline" id="close-vaccination-certificate">Close</button>
+                <button class="btn btn-primary" id="download-vaccination-certificate">Download</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="edit-profile-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-edit-profile-modal">&times;</button>
+            <h3 class="modal-title">Edit Profile</h3>
+            <form id="edit-profile-form">
+                <div class="form-group">
+                    <label class="form-label">Profile Image</label>
+                    <div class="file-upload">
+                        <input type="file" class="file-upload-input" id="profile-image-upload" accept="image/*">
+                        <label for="profile-image-upload" class="file-upload-label">
+                            <span id="profile-file-upload-text">Click to upload or drag and drop</span>
+                        </label>
+                        <img id="profile-image-preview" class="file-upload-preview" src="" alt="Profile image preview">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" id="edit-profile-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" id="edit-profile-email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-input" id="edit-profile-phone" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-textarea" id="edit-profile-address" required></textarea>
+                </div>
+                <div id="adopter-preferences" style="display: none;">
+                    <div class="form-group">
+                        <label class="form-label">Preferred Pet Types</label>
+                        <input type="text" class="form-input" id="edit-profile-pet-types">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Home Type</label>
+                        <input type="text" class="form-input" id="edit-profile-home-type">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Yard Available</label>
+                        <input type="text" class="form-input" id="edit-profile-yard">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Other Pets</label>
+                        <input type="text" class="form-input" id="edit-profile-other-pets">
+                    </div>
+                </div>
+                <div id="owner-shelter-info" style="display: none;">
+                    <div class="form-group">
+                        <label class="form-label">Shelter Name</label>
+                        <input type="text" class="form-input" id="edit-profile-shelter-name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Years of Experience</label>
+                        <input type="text" class="form-input" id="edit-profile-experience">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Specialization</label>
+                        <input type="text" class="form-input" id="edit-profile-specialization">
+                    </div>
+                </div>
+                <div id="shelter-info" style="display: none;">
+                    <div class="form-group">
+                        <label class="form-label">Years of Operation</label>
+                        <input type="text" class="form-input" id="edit-shelter-experience">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Specialization</label>
+                        <input type="text" class="form-input" id="edit-shelter-specialization">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Capacity</label>
+                        <input type="text" class="form-input" id="edit-shelter-capacity">
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancel-edit-profile">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Application Modal -->
+    <div class="modal" id="edit-application-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-edit-application-modal">&times;</button>
+            <h3 class="modal-title">Edit Adoption Application</h3>
+            <form id="edit-application-form">
+                <input type="hidden" id="edit-application-id">
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" id="edit-applicant-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" id="edit-applicant-email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-input" id="edit-applicant-phone" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-textarea" id="edit-applicant-address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Home Type</label>
+                    <select class="form-select" id="edit-home-type" required>
+                        <option value="">Select Home Type</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="house">House</option>
+                        <option value="farm">Farm</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Do you have a yard?</label>
+                    <select class="form-select" id="edit-has-yard" required>
+                        <option value="">Select Option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Do you have other pets?</label>
+                    <select class="form-select" id="edit-has-pets" required>
+                        <option value="">Select Option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Experience with pets</label>
+                    <textarea class="form-textarea" id="edit-pet-experience" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Reason for adoption</label>
+                    <textarea class="form-textarea" id="edit-adoption-reason" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancel-edit-application">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Update Application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal" id="delete-confirmation-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-delete-modal">&times;</button>
+            <h3 class="modal-title" id="delete-modal-title">Confirm Deletion</h3>
+            <p id="delete-modal-message">Are you sure you want to delete this item? This action cannot be undone.</p>
+            <div class="form-actions">
+                <button class="btn btn-outline" id="cancel-delete">Cancel</button>
+                <button class="btn btn-danger" id="confirm-delete">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Follow-up Request Modal (Owner/Shelter) -->
+    <div class="modal" id="create-followup-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-create-followup-modal">&times;</button>
+            <h3 class="modal-title">Create Follow-up Request</h3>
+            <form id="create-followup-form">
+                <div class="form-group">
+                    <label class="form-label">Select Adopter</label>
+                    <select class="form-select" id="followup-adopter" required>
+                        <option value="">Select Adopter</option>
+                        <!-- Options will be dynamically populated -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Request Title</label>
+                    <input type="text" class="form-input" id="followup-title" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Request Description</label>
+                    <textarea class="form-textarea" id="followup-description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Request Type</label>
+                    <select class="form-select" id="followup-type" required>
+                        <option value="health">Health Update</option>
+                        <option value="behavior">Behavior Update</option>
+                        <option value="vaccination">Vaccination Records</option>
+                        <option value="general">General Update</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Due Date</label>
+                    <input type="date" class="form-input" id="followup-due-date" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancel-create-followup">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Create Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Follow-up Response Modal (Adopter) -->
+    <div class="modal" id="followup-response-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-followup-response-modal">&times;</button>
+            <div class="followup-container">
+                <h2 class="followup-title">Follow-up Request</h2>
+                
+                <div class="followup-request">
+                    <div class="followup-request-header">
+                        <h3 class="followup-request-title" id="followup-response-title">Health Check-up Update</h3>
+                        <span class="followup-request-date" id="followup-response-date">Requested on: 2023-06-15</span>
+                    </div>
+                    
+                    <div class="followup-request-description" id="followup-response-description">
+                        <p>We would like to check on how your adopted pet is doing. Please provide recent photos and an update on their health and behavior.</p>
+                    </div>
+                    
+                    <div class="followup-response">
+                        <div class="response-form active" id="followup-response-form">
+                            <div class="form-group">
+                                <label class="form-label">Response Message</label>
+                                <textarea class="form-textarea" id="response-message" placeholder="Provide an update about your pet..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Upload Photos/Videos</label>
+                                <div class="file-upload-area" id="followup-upload-area">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p>Click to upload or drag and drop</p>
+                                    <p class="small-text">Supports JPG, PNG, MP4 (max 10MB each)</p>
+                                </div>
+                                <input type="file" id="followup-files" multiple accept="image/*,video/*" style="display: none;">
+                                
+                                <div class="response-images" id="response-images">
+                                    <!-- Uploaded files preview will appear here -->
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Recent Vaccination Records (if any)</label>
+                                <input type="file" class="form-input" id="vaccination-records" accept=".pdf,.jpg,.png">
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline" id="cancel-response">Cancel</button>
+                                <button type="button" class="btn btn-primary" id="submit-response">Submit Response</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html> 
